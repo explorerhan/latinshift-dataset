@@ -1,3 +1,24 @@
+---
+license: cc-by-4.0
+pretty_name: Latinshift Latin–Romance–Germanic Lexical Dataset + etymology evals
+language:
+- la
+- en
+- es
+- fr
+- it
+- pt
+- de
+tags:
+- etymology
+- linguistics
+- latin
+- multilingual
+- benchmark
+size_categories:
+- n<1K
+---
+
 # Latinshift — Latin–Romance–Germanic Lexical Dataset + etymology evals
 
 A small, checkable dataset of **183 Latin etyma** with their reflexes in six modern languages
