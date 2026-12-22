@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite the archived Zenodo version."
+title: "Latinshift Latin–Romance–Germanic Lexical Dataset"
+type: dataset
+authors:
+  - family-names: Han
+    given-names: Fei
+    orcid: "https://orcid.org/0009-0008-6742-3880"
+year: 2026
+version: "3.1.1"
+license: CC-BY-4.0
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24991467
+    description: "Archived version 3.1.0 (180 etyma)"
+  - type: doi
+    value: 10.5281/zenodo.24711481
+    description: "Concept DOI"
+repository-artifact: "https://latinshift.com"

@@ -1,0 +1,29 @@
+{
+  "dataset_version": "3.1.0",
+  "n_etyma": 183,
+  "n_rule_classification": 183,
+  "n_form_prediction": 183,
+  "n_relationship_en": 148,
+  "rule_counts": {
+    "L0": 14,
+    "R0": 30,
+    "R1": 21,
+    "R2": 11,
+    "R3": 8,
+    "R4": 16,
+    "R5": 32,
+    "R6": 9,
+    "R7": 33,
+    "R8": 1,
+    "R9": 8
+  },
+  "rel_en_counts": {
+    "派生": 0,
+    "书面借词": 42,
+    "转借词": 92,
+    "早期借词": 11,
+    "同源": 3,
+    "无关": 0,
+    "—": 0
+  }
+}
