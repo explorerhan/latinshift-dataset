@@ -7,12 +7,13 @@ authors:
     given-names: Fei
     orcid: "https://orcid.org/0009-0008-6742-3880"
 year: 2026
-version: "3.1.1"
+version: "3.2.0"
+date-released: 2026-12-28
 license: CC-BY-4.0
 identifiers:
   - type: doi
     value: 10.5281/zenodo.24991467
-    description: "Archived version 3.1.0 (180 etyma)"
+    description: "Archived version 3.1.0 (180 etyma); v3.2.0 deposit pending"
   - type: doi
     value: 10.5281/zenodo.24711481
     description: "Concept DOI"

@@ -1,8 +1,8 @@
 # Latin–Romance–Germanic Lexical Dataset
 
-Fei Han (韩飞) · Version 3.1.1 (working, 2026-12-22) · 183 etyma · 6 languages · CC BY 4.0
+Fei Han (韩飞) · Version 3.2.0 (2026-12-28) · 227 etyma · 6 languages · CC BY 4.0
 
-> Version 3.1.0 archived on Zenodo (2026-12-09, DOI 10.5281/zenodo.24991467) contains 180 etyma. This working tree adds 3 etyma (abolere, illum, unum) and has not yet been deposited.
+> Version 3.2.0 is prepared for Zenodo; the deposit is pending. The last archived version is 3.1.0 (180 etyma, 2026-12-09, DOI 10.5281/zenodo.24991467), which remains available as a separate version.
 
 ---
 
@@ -10,13 +10,13 @@ Fei Han (韩飞) · Version 3.1.1 (working, 2026-12-22) · 183 etyma · 6 langua
 
 | File | Rows | Description |
 |---|---|---|
-| `romance.tsv` | 183 | Latin → Italian, Spanish, French, Portuguese: forms, IPA, sound-change rule |
-| `en-de.tsv` | 183 | Latin → English, German: forms, IPA, relationship label |
-| `lexicon.tsv` | 183 | Lemma, part of speech, Chinese/English gloss, cultural note |
+| `romance.tsv` | 227 | Latin → Italian, Spanish, French, Portuguese: forms, IPA, sound-change rule |
+| `en-de.tsv` | 227 | Latin → English, German: forms, IPA, relationship label |
+| `lexicon.tsv` | 227 | Lemma, part of speech, Chinese/English gloss, cultural note |
 | `README.md` | — | This file |
 | `LICENSE` | — | CC BY 4.0 notice and attribution text |
 
-All files are UTF-8, tab-separated, with a header row. Join on the `latin` column; the three files contain the same 183 keys.
+All files are UTF-8, tab-separated, with a header row. Join on the `latin` column; the three files contain the same 227 keys.
 
 ## Key field
 
@@ -58,6 +58,6 @@ CC BY 4.0. Attribution: Fei Han (韩飞), https://latinshift.com
 ```
 Han, Fei. (2026).
 拉丁语—罗曼语—日耳曼语对照数据集 (Version 3.1.0) [Data set].
-Zenodo. https://doi.org/10.5281/zenodo.24991467  (version 3.1.0 DOI)
+Zenodo. https://doi.org/10.5281/zenodo.24991467  (latest archived version; 3.2.0 deposit pending)
 Concept DOI: https://doi.org/10.5281/zenodo.24711481
 ```

@@ -21,7 +21,7 @@ size_categories:
 
 # Latinshift — Latin–Romance–Germanic Lexical Dataset + etymology evals
 
-A small, checkable dataset of **183 Latin etyma** with their reflexes in six modern languages
+A small, checkable dataset of **227 Latin etyma** with their reflexes in six modern languages
 (Italian, Spanish, French, Portuguese, English, German), IPA, a sound-change rule label,
 and a relationship label for English and German — plus verifiable task sets built from it.
 
@@ -33,19 +33,21 @@ and a relationship label for English and German — plus verifiable task sets bu
 
 | File | Rows | Columns |
 |---|---:|---|
-| `dataset/romance.tsv` | 183 | `latin, rule, ipa_la, es, ipa_es, it, ipa_it, fr, ipa_fr, pt, ipa_pt` |
-| `dataset/en-de.tsv` | 183 | `latin, rule, ipa_la, en, rel_en, ipa_en, de, rel_de, ipa_de, note` |
-| `dataset/lexicon.tsv` | 183 | `latin, lemma, pos, gloss_zh, gloss_en, culture` |
+| `dataset/romance.tsv` | 227 | `latin, rule, ipa_la, es, ipa_es, it, ipa_it, fr, ipa_fr, pt, ipa_pt` |
+| `dataset/en-de.tsv` | 227 | `latin, rule, ipa_la, en, rel_en, ipa_en, de, rel_de, ipa_de, note` |
+| `dataset/lexicon.tsv` | 227 | `latin, lemma, pos, gloss_zh, gloss_en, culture` |
 
 - Join the three files on `latin`; keys are unique and identical across files.
 - `rule` codes: **R1–R9** inherited sound changes, **R0** learned borrowing (no change applied),
   **L0** early Germanic borrowing from Latin. See `dataset/README.md` for definitions.
 - Missing values are `—`.
-- **Version note**: the working snapshot (v3.1.1, 2026-12-22) has 183 etyma — it adds
-  `abolere`, `illum`, `unum` to the archived **v3.1.0** (180 etyma, 2026-12-09,
+- **Version note**: this snapshot is **v3.2.0** (227 etyma, 2026-12-28). It adds 44 etyma
+  built on the Latin roots *ducere, mittere, portare, specere, venire, tenere, ferre, stare,
+  scribere* (mostly R4 `-tionem` nouns) on top of the 3 entries of the v3.1.1 working snapshot
+  (`abolere`, `illum`, `unum`). The last archived version is **v3.1.0** (180 etyma, 2026-12-09,
   DOI [10.5281/zenodo.24991467](https://doi.org/10.5281/zenodo.24991467),
   concept DOI [10.5281/zenodo.24711481](https://doi.org/10.5281/zenodo.24711481)).
-  The 3 added rows are not yet deposited on Zenodo.
+  The v3.2.0 deposit on Zenodo is pending; its DOI will be added here once published.
 
 ### License
 
@@ -57,7 +59,7 @@ Code (`evals/`): MIT. See `LICENSE`.
 ```
 Han, Fei. (2026).
 拉丁语—罗曼语—日耳曼语对照数据集 (Version 3.1.0) [Data set].
-Zenodo. https://doi.org/10.5281/zenodo.24991467
+Zenodo. https://doi.org/10.5281/zenodo.24991467  (latest archived version; v3.2.0 deposit pending)
 ```
 
 ## Evals (verifiable tasks from the dataset)
@@ -66,9 +68,9 @@ Zenodo. https://doi.org/10.5281/zenodo.24991467
 
 | Task | File | Items | What the model must do | Grading |
 |---|---:|---:|---|---|
-| Rule classification | `evals/tasks/rule_classification.jsonl` | 183 | Given a Latin etymon and its es/it/fr/pt forms → pick the rule code (11 choices) | exact match |
-| Form prediction | `evals/tasks/form_prediction.jsonl` | 183 | Given Latin, English gloss and rule description → predict es/it/fr/pt forms | per-language exact match (normalized) |
-| Relationship label | `evals/tasks/relationship_en.jsonl` | 148 | Given Latin etymon and English word → choose `rel_en` label | exact match |
+| Rule classification | `evals/tasks/rule_classification.jsonl` | 227 | Given a Latin etymon and its es/it/fr/pt forms → pick the rule code (11 choices) | exact match |
+| Form prediction | `evals/tasks/form_prediction.jsonl` | 227 | Given Latin, English gloss and rule description → predict es/it/fr/pt forms | per-language exact match (normalized) |
+| Relationship label | `evals/tasks/relationship_en.jsonl` | 190 | Given Latin etymon and English word → choose `rel_en` label | exact match |
 
 Rebuild tasks:
 
@@ -95,17 +97,17 @@ Results are written to `evals/results/<task>-<model>.jsonl` with per-item scores
 
 ### Notes on the tasks
 
-- The dataset is a curated sample (183 etyma), not an exhaustive lexicon; memorization by a model
+- The dataset is a curated sample (227 etyma), not an exhaustive lexicon; memorization by a model
   is possible for well-known words. Use the tasks as a sanity check and a template for
   held-out extensions, not as a leaderboard.
 - `rule_classification` labels follow the dataset's bookkeeping: `R0` marks learned borrowings,
   `L0` early Germanic borrowings; some rows are only decidable with that convention in mind.
-- `relationship_en` covers the 148 rows that have an English counterpart (35 rows have `—`).
+- `relationship_en` covers the 190 rows that have an English counterpart (37 rows have `—`).
 
 ## Repository layout
 
 ```
-dataset/     dataset snapshot (v3.1.1, 183 etyma) + README + LICENSE
+dataset/     dataset snapshot (v3.2.0, 227 etyma) + README + LICENSE
 evals/       build_tasks.py, run_eval.py, tasks/*.jsonl, tasks/stats.json
 docs/        en-information-architecture.md (planned /en/ pages and tool spec)
 ```

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build verifiable etymology tasks from the Latinshift dataset (v3.1.0).
+"""Build verifiable etymology tasks from the Latinshift dataset (v3.2.0).
 
 Outputs JSONL files in evals/tasks/:
   - rule_classification.jsonl  : identify the sound-change rule class from a Latin
@@ -11,8 +11,8 @@ Outputs JSONL files in evals/tasks/:
                                  language, early Germanic borrowing, cognate,
                                  unrelated, or no counterpart)
 
-Dataset: Han, Fei. (2026). Latin-Romance-Germanic Lexical Dataset (v3.1.0),
-CC BY 4.0, https://doi.org/10.5281/zenodo.24991467
+Dataset: Han, Fei. (2026). Latin-Romance-Germanic Lexical Dataset (v3.2.0),
+CC BY 4.0. Archived version 3.1.0: https://doi.org/10.5281/zenodo.24991467
 """
 from __future__ import annotations
 
@@ -118,7 +118,7 @@ def main() -> None:
     write_jsonl(OUT / "relationship_en.jsonl", rel_items)
 
     stats = {
-        "dataset_version": "3.1.0",
+        "dataset_version": "3.2.0",
         "n_etyma": len(keys),
         "n_rule_classification": len(rule_items),
         "n_form_prediction": len(form_items),
