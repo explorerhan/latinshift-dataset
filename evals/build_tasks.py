@@ -12,7 +12,7 @@ Outputs JSONL files in evals/tasks/:
                                  unrelated, or no counterpart)
 
 Dataset: Han, Fei. (2026). Latin-Romance-Germanic Lexical Dataset (v3.2.0),
-CC BY 4.0. Archived version 3.1.0: https://doi.org/10.5281/zenodo.24991467
+CC BY 4.0. Archived version 3.2.0: https://doi.org/10.5281/zenodo.25795571 (previous version 3.1.0: https://doi.org/10.5281/zenodo.24991467)
 """
 from __future__ import annotations
 

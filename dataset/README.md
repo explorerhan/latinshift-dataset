@@ -2,7 +2,7 @@
 
 Fei Han (韩飞) · Version 3.2.0 (2026-12-28) · 227 etyma · 6 languages · CC BY 4.0
 
-> Version 3.2.0 is prepared for Zenodo; the deposit is pending. The last archived version is 3.1.0 (180 etyma, 2026-12-09, DOI 10.5281/zenodo.24991467), which remains available as a separate version.
+> This version is archived on Zenodo (DOI 10.5281/zenodo.25795571). Version 3.1.0 (180 etyma, DOI 10.5281/zenodo.24991467) remains available as a separate version.
 
 ---
 
@@ -57,7 +57,7 @@ CC BY 4.0. Attribution: Fei Han (韩飞), https://latinshift.com
 
 ```
 Han, Fei. (2026).
-拉丁语—罗曼语—日耳曼语对照数据集 (Version 3.1.0) [Data set].
-Zenodo. https://doi.org/10.5281/zenodo.24991467  (latest archived version; 3.2.0 deposit pending)
+拉丁语—罗曼语—日耳曼语对照数据集 (Version 3.2.0) [Data set].
+Zenodo. https://doi.org/10.5281/zenodo.25795571  (version 3.2.0 DOI)
 Concept DOI: https://doi.org/10.5281/zenodo.24711481
 ```

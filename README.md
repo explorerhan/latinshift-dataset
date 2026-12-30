@@ -44,10 +44,11 @@ and a relationship label for English and German — plus verifiable task sets bu
 - **Version note**: this snapshot is **v3.2.0** (227 etyma, 2026-12-28). It adds 44 etyma
   built on the Latin roots *ducere, mittere, portare, specere, venire, tenere, ferre, stare,
   scribere* (mostly R4 `-tionem` nouns) on top of the 3 entries of the v3.1.1 working snapshot
-  (`abolere`, `illum`, `unum`). The last archived version is **v3.1.0** (180 etyma, 2026-12-09,
-  DOI [10.5281/zenodo.24991467](https://doi.org/10.5281/zenodo.24991467),
-  concept DOI [10.5281/zenodo.24711481](https://doi.org/10.5281/zenodo.24711481)).
-  The v3.2.0 deposit on Zenodo is pending; its DOI will be added here once published.
+  (`abolere`, `illum`, `unum`). Archived on Zenodo: **v3.2.0** (227 etyma, 2026-12-28,
+  DOI [10.5281/zenodo.25795571](https://doi.org/10.5281/zenodo.25795571));
+  previous version **v3.1.0** (180 etyma, 2026-12-09,
+  DOI [10.5281/zenodo.24991467](https://doi.org/10.5281/zenodo.24991467));
+  concept DOI [10.5281/zenodo.24711481](https://doi.org/10.5281/zenodo.24711481).
 
 ### License
 
@@ -58,8 +59,8 @@ Code (`evals/`): MIT. See `LICENSE`.
 
 ```
 Han, Fei. (2026).
-拉丁语—罗曼语—日耳曼语对照数据集 (Version 3.1.0) [Data set].
-Zenodo. https://doi.org/10.5281/zenodo.24991467  (latest archived version; v3.2.0 deposit pending)
+拉丁语—罗曼语—日耳曼语对照数据集 (Version 3.2.0) [Data set].
+Zenodo. https://doi.org/10.5281/zenodo.25795571
 ```
 
 ## Evals (verifiable tasks from the dataset)
